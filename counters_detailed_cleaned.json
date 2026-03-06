@@ -1,0 +1,5033 @@
+{
+  "abaddon": [
+    {
+      "hero": "Ancient Apparition",
+      "reason": "Ice Blast отключает хил и сильно ослабляет Borrowed Time.",
+      "tips": [
+        "Синхронизируй ульт с фокусом"
+      ],
+      "items": [
+        "Aghanim's Shard",
+        "Glimmer Cape"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает своевременным сейвам и диспелам.",
+      "tips": [
+        "Держи позицию вне радиуса прокаста"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Viper",
+      "reason": "Break частично нейтрализует пассивку и заставляет драться без регена.",
+      "tips": [],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Shadow Demon",
+      "reason": "Purge/Disruption ломают щиты и тайминги ульта.",
+      "tips": [
+        "Сохраняй ману на сейв"
+      ],
+      "items": [
+        "Aether Lens"
+      ]
+    },
+    {
+      "hero": "Doom",
+      "reason": "Doom отключает все способности, вынуждая умирать без ульта.",
+      "tips": [
+        "Инициируй первым"
+      ],
+      "items": [
+        "Blink Dagger",
+        "BKB"
+      ]
+    }
+  ],
+  "alchemist": [
+    {
+      "hero": "Ancient Apparition",
+      "reason": "Ice Blast режет хил от химии и предметов.",
+      "tips": [
+        "Фокус после ульта"
+      ],
+      "items": [
+        "Veil",
+        "Aghanim's Shard"
+      ]
+    },
+    {
+      "hero": "Ursa",
+      "reason": "Сильнее в раннем-мидгейме, ломает строения до слотов.",
+      "tips": [
+        "Ранний Рошан"
+      ],
+      "items": [
+        "Diffusal Blade"
+      ]
+    },
+    {
+      "hero": "Doom",
+      "reason": "Doom выключает Алхимика на весь файт.",
+      "tips": [
+        "Лови на фарме"
+      ],
+      "items": [
+        "Blink",
+        "BKB"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Манаберн по большому инт-пулу.",
+      "tips": [
+        "Сентри против инвиза"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Viper",
+      "reason": "Кайтит и давит линию, не даёт спокойно фармить стаки.",
+      "tips": [
+        "Вардь леса соперника"
+      ],
+      "items": [
+        "Hurricane Pike"
+      ]
+    }
+  ],
+  "ancient apparition": [
+    {
+      "hero": "Clockwerk",
+      "reason": "Добирается до бэклайна и прерывает ульт.",
+      "tips": [
+        "Инициация с виженом"
+      ],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Ломает позицию с любой дистанции.",
+      "tips": [
+        "Контроль маны"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Смоук-сайленс мешает касту ульта.",
+      "tips": [
+        "Детект"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Carapace и ганги по карте.",
+      "tips": [
+        "Сентри/Дасты"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Spirit Breaker",
+      "reason": "Преследует по всей карте.",
+      "tips": [
+        "Холд ТП"
+      ],
+      "items": [
+        "Shadow Blade"
+      ]
+    }
+  ],
+  "anti-mage": [
+    {
+      "hero": "Bloodseeker",
+      "reason": "Rupture наказывает за мобильность AM.",
+      "tips": [
+        "Ставь вижен на леса"
+      ],
+      "items": [
+        "BKB",
+        "Halberd"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Двойной контроль и манаберн до блинка.",
+      "tips": [
+        "Держи ману на прокаст"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    },
+    {
+      "hero": "Shadow Shaman",
+      "reason": "Hex+Shackles не дают уйти.",
+      "tips": [
+        "Смотри позицию"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    },
+    {
+      "hero": "Phantom Assassin",
+      "reason": "Быстрый фокус до Manta/BKB.",
+      "tips": [
+        "Контроль Рошана"
+      ],
+      "items": [
+        "BKB",
+        "Basher"
+      ]
+    },
+    {
+      "hero": "Axe",
+      "reason": "Call ловит во время фарма и сплит-пуша.",
+      "tips": [
+        "Смоки на треугольник"
+      ],
+      "items": [
+        "Blink",
+        "Blade Mail"
+      ]
+    }
+  ],
+  "arc warden": [
+    {
+      "hero": "Storm Spirit",
+      "reason": "Достигает бэклайна, ломает темп и сплит-пуш.",
+      "tips": [
+        "Орчид тайминг"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция в когах лишает места для кайт-позиции.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Phantom Assassin",
+      "reason": "Влет и быстрый килл по тонкой цели.",
+      "tips": [
+        "Dust vs Spark Wraith"
+      ],
+      "items": [
+        "BKB",
+        "Desolator"
+      ]
+    },
+    {
+      "hero": "Pangolier",
+      "reason": "Ролл по зоне Tempest Double, сбивает касты.",
+      "tips": [
+        "Управляй углами ролла"
+      ],
+      "items": [
+        "Basher"
+      ]
+    },
+    {
+      "hero": "Lycan",
+      "reason": "Ломает здания быстрее, чем Arc def'ает.",
+      "tips": [
+        "Проталкивай две линии"
+      ],
+      "items": [
+        "BKB",
+        "AC"
+      ]
+    }
+  ],
+  "axe": [
+    {
+      "hero": "Viper",
+      "reason": "Break отключает Helix; постоянный кайт.",
+      "tips": [
+        "Пике для дистанции"
+      ],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Venomancer",
+      "reason": "Доты и замедления мешают найти колл.",
+      "tips": [
+        "Вижен флангов"
+      ],
+      "items": [
+        "Spirit Vessel",
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Winter Wyvern",
+      "reason": "Cold Embrace переживает прокаст, Curse наказывает за зерг.",
+      "tips": [
+        "Сейвите керри"
+      ],
+      "items": [
+        "Glimmer",
+        "Aether Lens"
+      ]
+    },
+    {
+      "hero": "Drow Ranger",
+      "reason": "Сильный рейндж до блинка, silence.",
+      "tips": [
+        "Держи позицию"
+      ],
+      "items": [
+        "Hurricane Pike",
+        "Manta"
+      ]
+    },
+    {
+      "hero": "Necrophos",
+      "reason": "Scythe убирает инициатора надолго.",
+      "tips": [],
+      "items": [
+        "Greaves",
+        "Eul's"
+      ]
+    }
+  ],
+  "bane": [
+    {
+      "hero": "Silencer",
+      "reason": "Global и Last Word мешают каналке Fiend's Grip.",
+      "tips": [
+        "Байт на глобал"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Коги прерывают каналку и изолируют саппорта.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Carapace ловит Brain Sap/Enfeeble, ганги.",
+      "tips": [
+        "Сентри"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Влетает и ломает Grip.",
+      "tips": [
+        "TP сейв"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    },
+    {
+      "hero": "Rubick",
+      "reason": "Кража Grip; сильный контр-саппорт.",
+      "tips": [
+        "Следи за позиционкой"
+      ],
+      "items": [
+        "Aether"
+      ]
+    }
+  ],
+  "batrider": [
+    {
+      "hero": "Abaddon",
+      "reason": "Aphotic/ульт снимают Lasso.",
+      "tips": [
+        "Держи диспел для кора"
+      ],
+      "items": [
+        "Lotus"
+      ]
+    },
+    {
+      "hero": "Oracle",
+      "reason": "False Promise спасает утащенную цель.",
+      "tips": [
+        "Позиция в тылу"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Vengeful Spirit",
+      "reason": "Swap прерывает Lasso и спасает.",
+      "tips": [
+        "Шард на двойной своп"
+      ],
+      "items": [
+        "Aghanim's Shard"
+      ]
+    },
+    {
+      "hero": "Slark",
+      "reason": "Dark Pact снимает липы.",
+      "tips": [
+        "Сноубольте в ночь"
+      ],
+      "items": [
+        "Manta"
+      ]
+    }
+  ],
+  "beastmaster": [
+    {
+      "hero": "Enchantress",
+      "reason": "Увод крипов, ломает зоопуш тайминг.",
+      "tips": [
+        "Контроль нейтралов"
+      ],
+      "items": [
+        "Dragon Lance"
+      ]
+    },
+    {
+      "hero": "Chen",
+      "reason": "Зеркалит макро и уводит зверей.",
+      "tips": [
+        "Ранние смоки"
+      ],
+      "items": [
+        "Mekansm",
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Rubick",
+      "reason": "Крадёт Roar — мощный контр-ульт.",
+      "tips": [
+        "Сейви каст"
+      ],
+      "items": [
+        "Aether Lens"
+      ]
+    },
+    {
+      "hero": "Visage",
+      "reason": "Летающие юниты игнорят кабанов.",
+      "tips": [],
+      "items": [
+        "Aghanim's Scepter"
+      ]
+    },
+    {
+      "hero": "Phoenix",
+      "reason": "AoE мешает зоо-дэпушу, яйцо под Roar не спасти.",
+      "tips": [
+        "Защищай яйцо"
+      ],
+      "items": [
+        "Shiva's Guard"
+      ]
+    }
+  ],
+  "bloodseeker": [
+    {
+      "hero": "Pugna",
+      "reason": "Decrepify контрит Rupture и физ-урон.",
+      "tips": [
+        "Ward до файта"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Oracle",
+      "reason": "Dispel/Promise спасают под Rupture.",
+      "tips": [
+        "Держи дистанцию"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Abaddon",
+      "reason": "Aphotic и ульт снимают немощь с цели.",
+      "tips": [
+        "Сейви керри"
+      ],
+      "items": [
+        "Greaves"
+      ]
+    },
+    {
+      "hero": "Underlord",
+      "reason": "Pit и ауры режут темп забегов.",
+      "tips": [
+        "Контроль рун"
+      ],
+      "items": [
+        "Crimson",
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Troll Warlord",
+      "reason": "Стоит на месте, дерётся под Rupture.",
+      "tips": [
+        "Башер тайминг"
+      ],
+      "items": [
+        "Basher",
+        "BKB"
+      ]
+    }
+  ],
+  "bounty hunter": [
+    {
+      "hero": "Slardar",
+      "reason": "Corrosive Haze нивелирует инвиз, даёт вижен.",
+      "tips": [
+        "Рошан тайминг"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Инвиз-контргангер, ловит саппортов с треками.",
+      "tips": [
+        "Дасты/Сентри"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Zeus",
+      "reason": "Глобальный вижен мешает ганкам.",
+      "tips": [
+        "Играйте от вижена"
+      ],
+      "items": [
+        "Aether Lens"
+      ]
+    },
+    {
+      "hero": "Spirit Breaker",
+      "reason": "Глобальный влет ломает ганки BH.",
+      "tips": [
+        "Стаки брони"
+      ],
+      "items": [
+        "Shadow Blade"
+      ]
+    }
+  ],
+  "brewmaster": [
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает разделиться ультом.",
+      "tips": [
+        "БКБ тайминг"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Doom",
+      "reason": "Doom выключает героя до ульта.",
+      "tips": [
+        "Смоки на мид"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Oracle",
+      "reason": "False Promise контрит фокус до сплита.",
+      "tips": [
+        "Позиция далеко"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Viper",
+      "reason": "Кайтит и давит линию.",
+      "tips": [],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Rubick",
+      "reason": "Кража ульта опасна в контр-инициации.",
+      "tips": [
+        "Не стой в центре"
+      ],
+      "items": [
+        "Aether"
+      ]
+    }
+  ],
+  "bristleback": [
+    {
+      "hero": "Viper",
+      "reason": "Break отключает пассивку спины.",
+      "tips": [
+        "Не дай зайти в клоз"
+      ],
+      "items": [
+        "Dragon Lance",
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Necrophos",
+      "reason": "Scythe и постоянный HP-потеря обнуляют плотность.",
+      "tips": [
+        "Покупай Greaves"
+      ],
+      "items": [
+        "Shiva's Guard",
+        "Spirit Vessel"
+      ]
+    },
+    {
+      "hero": "Outworld Devourer",
+      "reason": "Astral вынимает цель, чистый урон добивает.",
+      "tips": [],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Ursa",
+      "reason": "Fury Swipes быстро настакивают урон в спину.",
+      "tips": [
+        "Инициируй первым"
+      ],
+      "items": [
+        "Diffusal",
+        "Basher"
+      ]
+    },
+    {
+      "hero": "Timbersaw",
+      "reason": "Чистый урон и броня против физы.",
+      "tips": [
+        "Лови тайминги чаней"
+      ],
+      "items": [
+        "Lotus",
+        "Hood"
+      ]
+    }
+  ],
+  "broodmother": [
+    {
+      "hero": "Axe",
+      "reason": "Helix чистит пауков, Call ловит в лесу.",
+      "tips": [
+        "Смоки под паучьи лагеря"
+      ],
+      "items": [
+        "Crimson Guard"
+      ]
+    },
+    {
+      "hero": "Earthshaker",
+      "reason": "Echo Slam/AoE стирают рой.",
+      "tips": [
+        "Фарм Blink"
+      ],
+      "items": [
+        "Blink",
+        "Shard"
+      ]
+    },
+    {
+      "hero": "Sand King",
+      "reason": "Песок и эпицентр чистят пауков.",
+      "tips": [],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Zeus",
+      "reason": "Чистит рой с дистанции, даёт вижен.",
+      "tips": [
+        "Держи дистанцию"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Underlord",
+      "reason": "Firestorm/Atrophy ауры контрят зоопуш.",
+      "tips": [
+        "Дэфите тавера с TP"
+      ],
+      "items": [
+        "Crimson",
+        "Pipe"
+      ]
+    }
+  ],
+  "centaur warrunner": [
+    {
+      "hero": "Viper",
+      "reason": "Кайт и урон с рейнджа, мешает инициации.",
+      "tips": [
+        "Контроль вижена"
+      ],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Venomancer",
+      "reason": "Доты режут вход, Stampede не спасает.",
+      "tips": [
+        "Pipe тайминг"
+      ],
+      "items": [
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Necrophos",
+      "reason": "Scythe по толстым целям — смертельно.",
+      "tips": [],
+      "items": [
+        "Shiva's"
+      ]
+    },
+    {
+      "hero": "Timbersaw",
+      "reason": "Танкует и режет физ-урон.",
+      "tips": [],
+      "items": [
+        "Lotus"
+      ]
+    },
+    {
+      "hero": "Dazzle",
+      "reason": "Weave/Grave переживают влет.",
+      "tips": [
+        "Сейв ульт под влет"
+      ],
+      "items": [
+        "Glimmer"
+      ]
+    }
+  ],
+  "chaos knight": [
+    {
+      "hero": "Tidehunter",
+      "reason": "Ravage/Anchor Smash режут урон иллюзий.",
+      "tips": [
+        "Равнейшн под БКБ"
+      ],
+      "items": [
+        "Pipe",
+        "Crimson"
+      ]
+    },
+    {
+      "hero": "Axe",
+      "reason": "Helix/Call против пачек иллюзий.",
+      "tips": [
+        "Crimson для команды"
+      ],
+      "items": [
+        "Crimson"
+      ]
+    },
+    {
+      "hero": "Underlord",
+      "reason": "Atrophy/Firestorm чистят армаду.",
+      "tips": [],
+      "items": [
+        "Crimson",
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Phoenix",
+      "reason": "Sun Ray/AoE против иллюзий.",
+      "tips": [
+        "Дефите яйцо"
+      ],
+      "items": [
+        "Shiva's"
+      ]
+    },
+    {
+      "hero": "Leshrac",
+      "reason": "Постоянный AoE разгоняет иллюзии.",
+      "tips": [
+        "Ранний Bloodstone"
+      ],
+      "items": [
+        "Bloodstone"
+      ]
+    }
+  ],
+  "chen": [
+    {
+      "hero": "Enchantress",
+      "reason": "Отбирает крипов и ломает пуш-тайминг.",
+      "tips": [
+        "Спорьте за нейтралов"
+      ],
+      "items": [
+        "Dragon Lance"
+      ]
+    },
+    {
+      "hero": "Earthshaker",
+      "reason": "AoE контроль против зоо.",
+      "tips": [
+        "Стоять за спиной"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Zeus",
+      "reason": "Очищает волны крипов с дистанции.",
+      "tips": [],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Underlord",
+      "reason": "Firestorm/Atrophy и глобальный сейв.",
+      "tips": [
+        "Не бейся без Pipe"
+      ],
+      "items": [
+        "Crimson",
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Rubick",
+      "reason": "Крадёт Hand of God или щиты.",
+      "tips": [
+        "Береги позицию"
+      ],
+      "items": [
+        "Aether"
+      ]
+    }
+  ],
+  "clinkz": [
+    {
+      "hero": "Slardar",
+      "reason": "Вижен под инвиз, ловит на карте.",
+      "tips": [
+        "Сентри"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Zeus",
+      "reason": "Глобальный вижен, маг-урон.",
+      "tips": [
+        "Спрятанная позиция"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Контр-ганги и сайленс.",
+      "tips": [
+        "Дасты"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция в когах.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Spirit Breaker",
+      "reason": "Глобальная агрессия преследует фарм.",
+      "tips": [
+        "TP-реакция"
+      ],
+      "items": [
+        "Shadow Blade"
+      ]
+    }
+  ],
+  "clockwerk": [
+    {
+      "hero": "Viper",
+      "reason": "Дальний кайт и урон через коги.",
+      "tips": [
+        "Пики"
+      ],
+      "items": [
+        "Dragon Lance"
+      ]
+    },
+    {
+      "hero": "Vengeful Spirit",
+      "reason": "Swap вытаскивает союзника из когов.",
+      "tips": [
+        "Сохраняй ману"
+      ],
+      "items": [
+        "Aghanim's Scepter"
+      ]
+    },
+    {
+      "hero": "Lina",
+      "reason": "Burst/стан через коги.",
+      "tips": [
+        "BKB тайминг"
+      ],
+      "items": [
+        "BKB"
+      ]
+    },
+    {
+      "hero": "Ursa",
+      "reason": "Убивает в упоре быстрее.",
+      "tips": [
+        "Позиция по бокам"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Underlord",
+      "reason": "Pit ломает влеты, ауры контрят Blade Mail.",
+      "tips": [],
+      "items": [
+        "Crimson",
+        "Pipe"
+      ]
+    }
+  ],
+  "crystal maiden": [
+    {
+      "hero": "Clockwerk",
+      "reason": "Прерывает каналку ульта и изолирует саппорта.",
+      "tips": [
+        "Хранить TP"
+      ],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global/Last Word мешают кастам.",
+      "tips": [],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Carapace ловит аое, легкие ганги.",
+      "tips": [
+        "Сентри"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс из смока.",
+      "tips": [
+        "Детект"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Дивинг в бэклайн, подрезает саппорта.",
+      "tips": [
+        "Вижен по флангам"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    }
+  ],
+  "dark seer": [
+    {
+      "hero": "Oracle",
+      "reason": "Dispel снимает Ion Shell/Surge, сейвит.",
+      "tips": [
+        "Береги ману"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает вакуум-комбе.",
+      "tips": [
+        "Держи глобал под файт"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Rubick",
+      "reason": "Кража Wall/Vacuum — сильный ответ.",
+      "tips": [
+        "Не кастуй очевидно"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Carapace ловит шелл/станы.",
+      "tips": [],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Коги изолируют саппорта без блинка.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    }
+  ],
+  "dark willow": [
+    {
+      "hero": "Silencer",
+      "reason": "Global ломает страх/ульт и сейвы.",
+      "tips": [
+        "Не трать глобал по пустому"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Oracle",
+      "reason": "Dispel снимает корни/страх.",
+      "tips": [
+        "Позиция"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция саппорта без эскейпа.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Много контроля до БКБ.",
+      "tips": [
+        "Сохраняй ману"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Zeus",
+      "reason": "Перестреливает на дистанции.",
+      "tips": [
+        "Фарм Aether"
+      ],
+      "items": [
+        "Aether"
+      ]
+    }
+  ],
+  "dawnbreaker": [
+    {
+      "hero": "Viper",
+      "reason": "Кайтит и не пускает в драку.",
+      "tips": [
+        "Ставь вижен на входы"
+      ],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Disruptor",
+      "reason": "Glimpse сбивает глобальные прилёты.",
+      "tips": [
+        "Старайся держать ульт"
+      ],
+      "items": [
+        "Aghanim's"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global прерывает Solar Guardian.",
+      "tips": [],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Axe",
+      "reason": "Call прерывает прыжки.",
+      "tips": [
+        "Позиция за деревьями"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Oracle",
+      "reason": "Сейвит цель от врыва.",
+      "tips": [],
+      "items": [
+        "Aether"
+      ]
+    }
+  ],
+  "dazzle": [
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает Grave/Heal.",
+      "tips": [
+        "Force под сейв"
+      ],
+      "items": [
+        "Force",
+        "Glimmer"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Карает за спам заклинаний.",
+      "tips": [
+        "Сентри/Dust"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция саппорта.",
+      "tips": [
+        "TP-реакция"
+      ],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Дивинг в тыл, быстрый фокус.",
+      "tips": [
+        "Орчид тайминг"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс/смоук.",
+      "tips": [
+        "Вижен"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    }
+  ],
+  "death prophet": [
+    {
+      "hero": "Silencer",
+      "reason": "Global ломает заход под экзорцизм.",
+      "tips": [
+        "Забайти глобал"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Двойной контроль до экзо.",
+      "tips": [
+        "Пикни блинк"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Ancient Apparition",
+      "reason": "Ice Blast режет Spirit Siphon/Heal.",
+      "tips": [
+        "Синхронизируй ульт"
+      ],
+      "items": [
+        "Aghanim's Shard"
+      ]
+    },
+    {
+      "hero": "Doom",
+      "reason": "Выключает героя на файт.",
+      "tips": [],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Clinkz",
+      "reason": "Сносит строения быстрее, чем DP пушит.",
+      "tips": [
+        "Gleipnir сетап"
+      ],
+      "items": [
+        "Gleipnir"
+      ]
+    }
+  ],
+  "disruptor": [
+    {
+      "hero": "Juggernaut",
+      "reason": "Blade Fury/Manta выходят из Static Storm.",
+      "tips": [
+        "Сэйв манту на шторм"
+      ],
+      "items": [
+        "Manta"
+      ]
+    },
+    {
+      "hero": "Lifestealer",
+      "reason": "Rage игнорит купол и немоту.",
+      "tips": [],
+      "items": [
+        "Manta"
+      ]
+    },
+    {
+      "hero": "Oracle",
+      "reason": "False Promise вытаскивает из поля.",
+      "tips": [
+        "Сейвь ульт"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global перебивает инициацию Disruptor'а.",
+      "tips": [],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Инициирует раньше, чем Disruptor реагирует.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    }
+  ],
+  "doom": [
+    {
+      "hero": "Abaddon",
+      "reason": "Borrowed Time и диспелы спасают таргет.",
+      "tips": [
+        "Лови без ульта"
+      ],
+      "items": [
+        "Lotus"
+      ]
+    },
+    {
+      "hero": "Oracle",
+      "reason": "False Promise контрит Doom-цель.",
+      "tips": [
+        "Позиция позади"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Viper",
+      "reason": "Кайт до БКБ.",
+      "tips": [
+        "Сбей блинк виженом"
+      ],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Ursa",
+      "reason": "Забивает до каста Doom в ранних драках.",
+      "tips": [
+        "Рошан тайминг"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Lifestealer",
+      "reason": "Rage игнорит сало/ауры, Infest для мобильности.",
+      "tips": [],
+      "items": [
+        "Armlet"
+      ]
+    }
+  ],
+  "dragon knight": [
+    {
+      "hero": "Viper",
+      "reason": "Break выключает пассивку и реген.",
+      "tips": [
+        "Дави линию"
+      ],
+      "items": [
+        "Dragon Lance"
+      ]
+    },
+    {
+      "hero": "Timbersaw",
+      "reason": "Не боится брони и HP DK.",
+      "tips": [],
+      "items": [
+        "Lotus"
+      ]
+    },
+    {
+      "hero": "Ursa",
+      "reason": "Съедает в лоб 1v1.",
+      "tips": [
+        "Ранние драки"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Razor",
+      "reason": "Static Link ворует урон в затяжных файтах.",
+      "tips": [
+        "Форс стафф"
+      ],
+      "items": [
+        "BKB",
+        "Force"
+      ]
+    },
+    {
+      "hero": "Outworld Devourer",
+      "reason": "Astral сейвит цель, ломая комбо.",
+      "tips": [],
+      "items": [
+        "Hurricane Pike"
+      ]
+    }
+  ],
+  "drow ranger": [
+    {
+      "hero": "Phantom Assassin",
+      "reason": "Gap-close и крит-урон по сквиши.",
+      "tips": [
+        "Сентри против инвиза"
+      ],
+      "items": [
+        "BKB",
+        "MKB"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Hookshot ломает позицию, Cogs мешают стрелять.",
+      "tips": [
+        "Force Staff"
+      ],
+      "items": [
+        "Blade Mail",
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Зип в бэклайн с орчидом.",
+      "tips": [
+        "Держи ману"
+      ],
+      "items": [
+        "Orchid",
+        "BKB"
+      ]
+    },
+    {
+      "hero": "Slark",
+      "reason": "Перехватывает в лесу и соло-пикапит.",
+      "tips": [
+        "Дасты"
+      ],
+      "items": [
+        "Diffusal",
+        "BKB"
+      ]
+    },
+    {
+      "hero": "Spectre",
+      "reason": "Haunt нейтрализует позиционку.",
+      "tips": [],
+      "items": [
+        "Manta",
+        "Skadi"
+      ]
+    }
+  ],
+  "earth spirit": [
+    {
+      "hero": "Oracle",
+      "reason": "Dispel/False Promise контрят маг-бурст и сайленс.",
+      "tips": [
+        "Сэйв под камни"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает вкатам.",
+      "tips": [
+        "Байт на глобал"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Juggernaut",
+      "reason": "Blade Fury выходит из контроля.",
+      "tips": [
+        "Тайминг с катами"
+      ],
+      "items": [
+        "Manta"
+      ]
+    },
+    {
+      "hero": "Lifestealer",
+      "reason": "Rage игнорит сайленс.",
+      "tips": [],
+      "items": [
+        "Manta"
+      ]
+    },
+    {
+      "hero": "Shadow Demon",
+      "reason": "Disruption ломает сетап камнем.",
+      "tips": [],
+      "items": [
+        "Aether"
+      ]
+    }
+  ],
+  "earthshaker": [
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает контраинициации и Echo.",
+      "tips": [
+        "Держи БКБ"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Rubick",
+      "reason": "Крадёт Echo/Fissure — огромная угроза.",
+      "tips": [
+        "Фейк-касты"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Коги ломают позицию для эхо.",
+      "tips": [
+        "Играй от тумана"
+      ],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Carapace ловит тотем/фиссуры.",
+      "tips": [],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Phantom Assassin",
+      "reason": "Быстро убивает до блинка/даггера.",
+      "tips": [
+        "Сентри"
+      ],
+      "items": [
+        "BKB"
+      ]
+    }
+  ],
+  "elder titan": [
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает сетапу под Stomp/Splitter.",
+      "tips": [],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Не даёт поставить ауры, изоляция.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Ursa",
+      "reason": "Убивает саппорта до кастов.",
+      "tips": [],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Juggernaut",
+      "reason": "Blade Fury игнорит сетап.",
+      "tips": [],
+      "items": [
+        "Manta"
+      ]
+    },
+    {
+      "hero": "Disruptor",
+      "reason": "Glimpse ломает позицию ET.",
+      "tips": [],
+      "items": [
+        "Aghanim's"
+      ]
+    }
+  ],
+  "ember spirit": [
+    {
+      "hero": "Silencer",
+      "reason": "Global ломает ремнанты и влеты.",
+      "tips": [
+        "Провоцируй глобал"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Два дизейбла до дисэнгейджа.",
+      "tips": [
+        "Пикни блинк"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс мешает уходу ремнантом.",
+      "tips": [
+        "Дасты"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Doom",
+      "reason": "Полное отключение способностей.",
+      "tips": [],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Puck",
+      "reason": "Лиш+сайленс, держит в файте.",
+      "tips": [
+        "Не стой на линии"
+      ],
+      "items": [
+        "Witch Blade"
+      ]
+    }
+  ],
+  "enigma": [
+    {
+      "hero": "Silencer",
+      "reason": "Global контрит Black Hole.",
+      "tips": [
+        "Считай КД"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Rubick",
+      "reason": "Кража Black Hole — максимальная угроза.",
+      "tips": [
+        "Фейк-канал"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Beastmaster",
+      "reason": "Roar прерывает BH.",
+      "tips": [
+        "Лови BM первым"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Коги/хук сбивают каналку.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Carapace и стан в каналку.",
+      "tips": [],
+      "items": [
+        "Blink"
+      ]
+    }
+  ],
+  "faceless void": [
+    {
+      "hero": "Silencer",
+      "reason": "Global до хроно.",
+      "tips": [
+        "Не спеши с хроно"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Disruptor",
+      "reason": "Static Storm в хроно/после таймволка.",
+      "tips": [
+        "Аганим тайминг"
+      ],
+      "items": [
+        "Aghanim's Scepter"
+      ]
+    },
+    {
+      "hero": "Doom",
+      "reason": "Doom до хроно выключает кора.",
+      "tips": [
+        "Смоки"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Oracle",
+      "reason": "False Promise спасает из хроно.",
+      "tips": [
+        "Держись на рейндже"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Underlord",
+      "reason": "Crimson/Atrophy переживают урон в хроно.",
+      "tips": [],
+      "items": [
+        "Crimson",
+        "Pipe"
+      ]
+    }
+  ],
+  "grimstroke": [
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает комбе с двойным ультом.",
+      "tips": [],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция саппорта без эскейпа.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Pangolier",
+      "reason": "Ролл добирается в бэклайн.",
+      "tips": [
+        "Контроль угла"
+      ],
+      "items": [
+        "Basher"
+      ]
+    },
+    {
+      "hero": "Phantom Assassin",
+      "reason": "Быстро убивает до прокаста.",
+      "tips": [
+        "Сентри"
+      ],
+      "items": [
+        "BKB"
+      ]
+    }
+  ],
+  "gyrocopter": [
+    {
+      "hero": "Clockwerk",
+      "reason": "Коги ломают позицию и прерывают колдаун.",
+      "tips": [
+        "Смоки в лес"
+      ],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Spectre",
+      "reason": "Haunt добирается до кор-героя и мешает кайту.",
+      "tips": [
+        "Пушьте до 20-й"
+      ],
+      "items": [
+        "Manta",
+        "Skadi"
+      ]
+    },
+    {
+      "hero": "Slark",
+      "reason": "Соло-пикапы до БКБ-тайминга.",
+      "tips": [
+        "Дасты"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Влет в бэклайн и срыв прокаста.",
+      "tips": [
+        "Орчид"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    },
+    {
+      "hero": "Viper",
+      "reason": "Кайт и урон с рейнджа.",
+      "tips": [],
+      "items": [
+        "Hurricane Pike"
+      ]
+    }
+  ],
+  "huskar": [
+    {
+      "hero": "Viper",
+      "reason": "Побеждает линию: доты и Break нейтрализуют пассивки и реген.",
+      "tips": [
+        "Дави до Armlet"
+      ],
+      "items": [
+        "Dragon Lance",
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Ancient Apparition",
+      "reason": "Ice Blast выключает хил от жизненного запаса и предметов.",
+      "tips": [
+        "Комбинируй с фокусом"
+      ],
+      "items": [
+        "Aghanim's Shard",
+        "Glimmer"
+      ]
+    },
+    {
+      "hero": "Winter Wyvern",
+      "reason": "Cold Embrace спасает от физ. ДПС, Curse наказывает в тимфайте.",
+      "tips": [
+        "Держи позицию позади"
+      ],
+      "items": [
+        "Glimmer",
+        "Aether Lens"
+      ]
+    },
+    {
+      "hero": "Necrophos",
+      "reason": "Heartstopper+Reaper добивают Huskar в длинных драках.",
+      "tips": [],
+      "items": [
+        "Shiva's Guard",
+        "Greaves"
+      ]
+    },
+    {
+      "hero": "Ursa",
+      "reason": "Сильнее 1v1 до слотов на кайты.",
+      "tips": [
+        "Контроль Рошана"
+      ],
+      "items": [
+        "Diffusal",
+        "Basher"
+      ]
+    }
+  ],
+  "invoker": [
+    {
+      "hero": "Silencer",
+      "reason": "Global ломает прокаст и тимфайты.",
+      "tips": [
+        "Следи за КД глобала"
+      ],
+      "items": [
+        "Force",
+        "Glimmer"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Mana Burn по большому интеллекту, Carapace ловит рейзы/EMP.",
+      "tips": [
+        "Детект инвиза"
+      ],
+      "items": [
+        "Blink",
+        "Shard"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Влетает в мид, срывает касты и каналки.",
+      "tips": [
+        "Орчид ранним таймингом"
+      ],
+      "items": [
+        "Orchid",
+        "BKB"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Коги блокируют касты и изолируют.",
+      "tips": [],
+      "items": [
+        "Blade Mail",
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс из Смоука и быстрый фокус.",
+      "tips": [
+        "Сентри/Дасты"
+      ],
+      "items": [
+        "Diffusal",
+        "Basher"
+      ]
+    }
+  ],
+  "io": [
+    {
+      "hero": "Disruptor",
+      "reason": "Glimpse отменяет Relocate, Static Storm ловит связку.",
+      "tips": [
+        "Держи вижен"
+      ],
+      "items": [
+        "Aghanim's",
+        "Force"
+      ]
+    },
+    {
+      "hero": "Ancient Apparition",
+      "reason": "Ice Blast режет хил связки.",
+      "tips": [
+        "Ульт по Relocate-метке"
+      ],
+      "items": [
+        "Shard"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция и прерывание Tether/Relocate.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Два контроля чтобы убить Io до сейва.",
+      "tips": [
+        "Фокус первым"
+      ],
+      "items": [
+        "Blink",
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Spirit Breaker",
+      "reason": "Глобально наказывает попытки Relocate и фарм.",
+      "tips": [
+        "TP-реакция"
+      ],
+      "items": [
+        "Shadow Blade"
+      ]
+    }
+  ],
+  "jakiro": [
+    {
+      "hero": "Clockwerk",
+      "reason": "Входит сквозь фронт, прерывает каналки и закрутки.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает длительным кастам и сетапу.",
+      "tips": [
+        "Храни глобал под файт"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Добирается до медленного саппорта.",
+      "tips": [
+        "Вижен по флангам"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    },
+    {
+      "hero": "Rubick",
+      "reason": "Крадёт сильные аое-спеллы (Ice Path/Macro).",
+      "tips": [
+        "Следи за позиционкой"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс и быстрый фокус.",
+      "tips": [
+        "Детект"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    }
+  ],
+  "juggernaut": [
+    {
+      "hero": "Axe",
+      "reason": "Call прерывает Omnislash, Helix наказывает.",
+      "tips": [
+        "Call по анимации спина"
+      ],
+      "items": [
+        "Blade Mail",
+        "Vanguard"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Hex/Impale контролят после Blade Fury.",
+      "tips": [
+        "Сейв ману"
+      ],
+      "items": [
+        "Blink",
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Disruptor",
+      "reason": "Glimpse и Static Storm ловят без БКБ.",
+      "tips": [],
+      "items": [
+        "Aghanim's",
+        "Force"
+      ]
+    },
+    {
+      "hero": "Phantom Lancer",
+      "reason": "Omnislash рассеивается по иллюзиям.",
+      "tips": [
+        "Ранняя Manta"
+      ],
+      "items": [
+        "Diffusal",
+        "Heart"
+      ]
+    },
+    {
+      "hero": "Omniknight",
+      "reason": "Grace/Angel гасят физический урон.",
+      "tips": [
+        "Сейв под Omnislash"
+      ],
+      "items": [
+        "Greaves",
+        "Lotus"
+      ]
+    }
+  ],
+  "keeper of the light": [
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция мобильного саппорта без эскейпа.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Влеты в бэклайн, ломает каналки.",
+      "tips": [
+        "Орчид тайминг"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Carapace по Illuminate/Chakra, ганги.",
+      "tips": [
+        "Сентри"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс мешает кастам и отступлению.",
+      "tips": [
+        "Вижен"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global останавливает пуш-паттерн.",
+      "tips": [
+        "Держи позицию"
+      ],
+      "items": [
+        "Force"
+      ]
+    }
+  ],
+  "kunkka": [
+    {
+      "hero": "Oracle",
+      "reason": "False Promise нивелирует прокаст Лодки.",
+      "tips": [
+        "Сейв по фокусу"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Lifestealer",
+      "reason": "Rage игнорит X/корабль и позволяет врываться.",
+      "tips": [
+        "Следи за таймингами Rage"
+      ],
+      "items": [
+        "Manta"
+      ]
+    },
+    {
+      "hero": "Puck",
+      "reason": "Phase Shift/Jaunt выходят из комбо.",
+      "tips": [
+        "Учти Silence"
+      ],
+      "items": [
+        "Witch Blade"
+      ]
+    },
+    {
+      "hero": "Viper",
+      "reason": "Кайтит и харасит до даггера.",
+      "tips": [],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Timbersaw",
+      "reason": "Не боится физ. урона и контроля.",
+      "tips": [],
+      "items": [
+        "Lotus"
+      ]
+    }
+  ],
+  "legion commander": [
+    {
+      "hero": "Viper",
+      "reason": "Break и кайт мешают инициировать Duel.",
+      "tips": [
+        "Держи дистанцию"
+      ],
+      "items": [
+        "Dragon Lance"
+      ]
+    },
+    {
+      "hero": "Disruptor",
+      "reason": "Glimpse/Storm прерывают после Duel.",
+      "tips": [],
+      "items": [
+        "Aghanim's"
+      ]
+    },
+    {
+      "hero": "Oracle",
+      "reason": "False Promise ломает выигрыш Duel.",
+      "tips": [
+        "Сейв мейн-кора"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Axe",
+      "reason": "Counter-инициация Call'ом.",
+      "tips": [
+        "Форсируй файт на вижене"
+      ],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Pugna",
+      "reason": "Decrepify выключает физ. ДПС под Duel.",
+      "tips": [
+        "Ward до файта"
+      ],
+      "items": [
+        "Aether",
+        "Glimmer"
+      ]
+    }
+  ],
+  "leshrac": [
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Carapace на пульсации, Mana Burn — больно.",
+      "tips": [
+        "Сентри"
+      ],
+      "items": [
+        "Blink",
+        "Shard"
+      ]
+    },
+    {
+      "hero": "Anti-Mage",
+      "reason": "Burn режет ману, Morph/оффенс легкий.",
+      "tips": [
+        "Не спамь без нужды"
+      ],
+      "items": [
+        "Manta",
+        "BKB"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция мешает кайтить под Bloodstone.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global срывает прокаст Lesh.",
+      "tips": [],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс мешает отхилу/кастам.",
+      "tips": [
+        "Детект"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    }
+  ],
+  "lich": [
+    {
+      "hero": "Silencer",
+      "reason": "Global/Last Word ломают Chain Frost сетап.",
+      "tips": [],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция саппорта и отмена каналок.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Rubick",
+      "reason": "Кража Chain Frost — угрозa.",
+      "tips": [
+        "Прячься за коров"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс и быстрый фокус.",
+      "tips": [
+        "Сентри/Даст"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Juggernaut",
+      "reason": "Blade Fury игнорит контроль/slow.",
+      "tips": [],
+      "items": [
+        "Manta"
+      ]
+    }
+  ],
+  "lifestealer": [
+    {
+      "hero": "Faceless Void",
+      "reason": "Chronosphere игнорирует Rage и даёт фокус.",
+      "tips": [
+        "Сейв кнопки"
+      ],
+      "items": [
+        "MKB",
+        "Manta"
+      ]
+    },
+    {
+      "hero": "Winter Wyvern",
+      "reason": "Curse/Embrace контрят физ-урон.",
+      "tips": [
+        "Glimmer тайминг"
+      ],
+      "items": [
+        "Glimmer",
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Razor",
+      "reason": "Static Link ворует урон сквозь Rage.",
+      "tips": [
+        "Позиция"
+      ],
+      "items": [
+        "BKB",
+        "Refresher"
+      ]
+    },
+    {
+      "hero": "Viper",
+      "reason": "Кайт и Break мешают драться.",
+      "tips": [],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Ursa",
+      "reason": "Высокий ДПС в упоре, пробивает через Rage.",
+      "tips": [
+        "Рошан тайминг"
+      ],
+      "items": [
+        "Diffusal",
+        "Basher"
+      ]
+    }
+  ],
+  "lina": [
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Carapace ловит Laguna/стан, манаберн.",
+      "tips": [
+        "Не телеграфируй прокаст"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция дальника.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Влет и отключение до БКБ.",
+      "tips": [
+        "Орчид ранний"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Смоук-сайленс и фокус.",
+      "tips": [
+        "Вижен"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Puck",
+      "reason": "Сайленс/шифт контрят комбо.",
+      "tips": [],
+      "items": [
+        "Witch Blade"
+      ]
+    }
+  ],
+  "lion": [
+    {
+      "hero": "Anti-Mage",
+      "reason": "Manta/Blink избегают прокаста, манаберн в ответ.",
+      "tips": [
+        "Держи ману"
+      ],
+      "items": [
+        "Manta"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает инициации Lion.",
+      "tips": [],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Коги мешают кастить и держат в фокусе.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс, тонкая цель.",
+      "tips": [
+        "Дасты"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Carapace ловит прокаст, ганк-потенциал выше.",
+      "tips": [
+        "Сентри"
+      ],
+      "items": [
+        "Blink"
+      ]
+    }
+  ],
+  "lone druid": [
+    {
+      "hero": "Axe",
+      "reason": "Call держит Медведя/героя, Helix режет пуш.",
+      "tips": [
+        "Фокус по герою"
+      ],
+      "items": [
+        "Blade Mail",
+        "Crimson"
+      ]
+    },
+    {
+      "hero": "Winter Wyvern",
+      "reason": "Embrace спасает цель от Медведя, Curse наказывает.",
+      "tips": [
+        "Сейв позицию"
+      ],
+      "items": [
+        "Glimmer"
+      ]
+    },
+    {
+      "hero": "Phoenix",
+      "reason": "AoE мешает пушу, Sun Ray режет медведя.",
+      "tips": [],
+      "items": [
+        "Shiva's"
+      ]
+    },
+    {
+      "hero": "Underlord",
+      "reason": "Firestorm/Atrophy гасят пуш.",
+      "tips": [],
+      "items": [
+        "Crimson",
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Shadow Demon",
+      "reason": "Disruption спасает таргет от медведя.",
+      "tips": [],
+      "items": [
+        "Aether"
+      ]
+    }
+  ],
+  "luna": [
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция, не даёт кайтить под Eclipse.",
+      "tips": [
+        "Контроль вижена"
+      ],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Night Stalker",
+      "reason": "Фокусит ночью, ломает позицию.",
+      "tips": [
+        "Играйте днём"
+      ],
+      "items": [
+        "BKB"
+      ]
+    },
+    {
+      "hero": "Spectre",
+      "reason": "Haunt находит Луну и мешает ульту.",
+      "tips": [
+        "Деф вижен"
+      ],
+      "items": [
+        "Manta",
+        "Skadi"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Дивинг в бэклайн.",
+      "tips": [
+        "Орчид"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    },
+    {
+      "hero": "Viper",
+      "reason": "Кайтит на рейндже.",
+      "tips": [],
+      "items": [
+        "Hurricane Pike"
+      ]
+    }
+  ],
+  "lycan": [
+    {
+      "hero": "Axe",
+      "reason": "Call и Helix против зоопуша.",
+      "tips": [
+        "Crimson тайминг"
+      ],
+      "items": [
+        "Crimson"
+      ]
+    },
+    {
+      "hero": "Underlord",
+      "reason": "Ауры и Firestorm чистят саммонов.",
+      "tips": [],
+      "items": [
+        "Crimson",
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Enigma",
+      "reason": "Midnight Pulse режет зоо, Black Hole — контр-ульт.",
+      "tips": [
+        "Грейвсы"
+      ],
+      "items": [
+        "Greaves"
+      ]
+    },
+    {
+      "hero": "Timbersaw",
+      "reason": "Чистит саммонов и танчит.",
+      "tips": [],
+      "items": [
+        "Lotus"
+      ]
+    },
+    {
+      "hero": "Bristleback",
+      "reason": "Стоит фронтом против зоо.",
+      "tips": [],
+      "items": [
+        "Crimson"
+      ]
+    }
+  ],
+  "magnus": [
+    {
+      "hero": "Silencer",
+      "reason": "Global закрывает RP и Empower-размен.",
+      "tips": [
+        "Считай КД"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Rubick",
+      "reason": "Воровство RP/Skewer.",
+      "tips": [
+        "Фейк-касты"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция до блинка.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Disruptor",
+      "reason": "Static Storm ловит после Skewer.",
+      "tips": [
+        "Вижен"
+      ],
+      "items": [
+        "Aghanim's"
+      ]
+    },
+    {
+      "hero": "Axe",
+      "reason": "Call в контраинициацию.",
+      "tips": [
+        "Позиция в тумане"
+      ],
+      "items": [
+        "Blade Mail"
+      ]
+    }
+  ],
+  "marci": [
+    {
+      "hero": "Disruptor",
+      "reason": "Glimpse/Static ломают влеты и Dispose.",
+      "tips": [
+        "Аганим тайминг"
+      ],
+      "items": [
+        "Aghanim's"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global останавливает combo-цепочки.",
+      "tips": [],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Axe",
+      "reason": "Call ловит в прыжке, отражает урон.",
+      "tips": [
+        "Blade Mail"
+      ],
+      "items": [
+        "Blade Mail",
+        "Crimson"
+      ]
+    },
+    {
+      "hero": "Oracle",
+      "reason": "False Promise переживает burst Marci.",
+      "tips": [
+        "Сейв мейн-кора"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Viper",
+      "reason": "Кайтит ближний бой замедлениями.",
+      "tips": [],
+      "items": [
+        "Hurricane Pike"
+      ]
+    }
+  ],
+  "mars": [
+    {
+      "hero": "Viper",
+      "reason": "Кайт и дальность игнорят Arena.",
+      "tips": [
+        "Пике для позиционки"
+      ],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Venomancer",
+      "reason": "Замедления мешают инициировать.",
+      "tips": [
+        "Greaves/Pipe"
+      ],
+      "items": [
+        "Pipe",
+        "Greaves"
+      ]
+    },
+    {
+      "hero": "Outworld Devourer",
+      "reason": "Astral вытаскивает цель из арены.",
+      "tips": [],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global до арены.",
+      "tips": [],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Ursa",
+      "reason": "Сильный 1v1 в арене.",
+      "tips": [],
+      "items": [
+        "Diffusal",
+        "Basher"
+      ]
+    }
+  ],
+  "medusa": [
+    {
+      "hero": "Anti-Mage",
+      "reason": "Mana Burn режет щит Медузы.",
+      "tips": [
+        "Сплит-пуш под вижен"
+      ],
+      "items": [
+        "Manta"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Mana Burn по интеллексу.",
+      "tips": [
+        "Сентри"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Razor",
+      "reason": "Link ворует урон с большой дистанции.",
+      "tips": [],
+      "items": [
+        "BKB",
+        "Refresher"
+      ]
+    },
+    {
+      "hero": "Terrorblade",
+      "reason": "Иллюзии и урон по щиту.",
+      "tips": [
+        "Сейв Sunder"
+      ],
+      "items": [
+        "Manta",
+        "Skadi"
+      ]
+    },
+    {
+      "hero": "Naga Siren",
+      "reason": "Иллюзии давят карту, рвут ману.",
+      "tips": [
+        "Ранний Diffusal"
+      ],
+      "items": [
+        "Manta",
+        "Diffusal"
+      ]
+    }
+  ],
+  "meepo": [
+    {
+      "hero": "Earthshaker",
+      "reason": "Echo Slam/AoE стирают клонов.",
+      "tips": [
+        "Фарм Blink"
+      ],
+      "items": [
+        "Blink",
+        "Shard"
+      ]
+    },
+    {
+      "hero": "Axe",
+      "reason": "Helix и Call против многократных целей.",
+      "tips": [
+        "Crimson"
+      ],
+      "items": [
+        "Blade Mail",
+        "Crimson"
+      ]
+    },
+    {
+      "hero": "Leshrac",
+      "reason": "Постоянный AoE урон.",
+      "tips": [],
+      "items": [
+        "Bloodstone"
+      ]
+    },
+    {
+      "hero": "Ember Spirit",
+      "reason": "Sleight+Guard чистят пачки.",
+      "tips": [
+        "BKB тайминг"
+      ],
+      "items": [
+        "BKB"
+      ]
+    },
+    {
+      "hero": "Winter Wyvern",
+      "reason": "Curse по стакающимся Meepo.",
+      "tips": [
+        "Glimmer"
+      ],
+      "items": [
+        "Glimmer"
+      ]
+    }
+  ],
+  "mirana": [
+    {
+      "hero": "Clockwerk",
+      "reason": "Входит в бэклайн, мешает подстрелам.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Slark",
+      "reason": "Пикапит саппорта в лесу.",
+      "tips": [
+        "Дасты/Сентри"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Zeus",
+      "reason": "Распечатывает инвиз-ультом виженом.",
+      "tips": [],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Disruptor",
+      "reason": "Glimpse ловит на отходе после стрелы.",
+      "tips": [],
+      "items": [
+        "Aghanim's"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает длинным сетапам.",
+      "tips": [],
+      "items": [
+        "Force"
+      ]
+    }
+  ],
+  "monkey king": [
+    {
+      "hero": "Axe",
+      "reason": "Call сбивает с дерева, держит в арене.",
+      "tips": [
+        "Сентри против дерева"
+      ],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Timbersaw",
+      "reason": "Срубает деревья, танчит Wukong.",
+      "tips": [],
+      "items": [
+        "Lotus"
+      ]
+    },
+    {
+      "hero": "Zeus",
+      "reason": "Дает вижен на деревьях.",
+      "tips": [],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Batrider",
+      "reason": "Напалм и Firefly через арену.",
+      "tips": [],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Underlord",
+      "reason": "Firestorm контрит арену AoE.",
+      "tips": [],
+      "items": [
+        "Crimson",
+        "Pipe"
+      ]
+    }
+  ],
+  "morphling": [
+    {
+      "hero": "Ancient Apparition",
+      "reason": "Ice Blast выключает хил и свитч атрибутов.",
+      "tips": [
+        "Сейв ульт под фокус"
+      ],
+      "items": [
+        "Shard",
+        "Glimmer"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает переключению силы/ловкости.",
+      "tips": [
+        "Force"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Burst до свитча, Hex.",
+      "tips": [
+        "Позиция вне вижена"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Skywrath Mage",
+      "reason": "Seal+Burst на дистанции.",
+      "tips": [],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Doom",
+      "reason": "Отключает ключевые скиллы.",
+      "tips": [],
+      "items": [
+        "Blink"
+      ]
+    }
+  ],
+  "naga siren": [
+    {
+      "hero": "Axe",
+      "reason": "Helix чистит иллюзии.",
+      "tips": [
+        "Crimson"
+      ],
+      "items": [
+        "Crimson"
+      ]
+    },
+    {
+      "hero": "Sven",
+      "reason": "Кливы убирают армию.",
+      "tips": [
+        "BKB под бой"
+      ],
+      "items": [
+        "BKB",
+        "Daedalus"
+      ]
+    },
+    {
+      "hero": "Underlord",
+      "reason": "AoE и ауры против иллюзий.",
+      "tips": [],
+      "items": [
+        "Crimson",
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Lina",
+      "reason": "Burst по основной цели.",
+      "tips": [
+        "Ганг до Manta"
+      ],
+      "items": [
+        "BKB"
+      ]
+    },
+    {
+      "hero": "Zeus",
+      "reason": "Чистит иллюзии и даёт вижен.",
+      "tips": [],
+      "items": [
+        "Aether"
+      ]
+    }
+  ],
+  "nature's prophet": [
+    {
+      "hero": "Axe",
+      "reason": "Call ловит TP и сплит-пушера.",
+      "tips": [
+        "Смоки в лес"
+      ],
+      "items": [
+        "Blink",
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Преследует по лесам, изолирует.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Spirit Breaker",
+      "reason": "Глобально наказывает сплит.",
+      "tips": [
+        "TP на сейв"
+      ],
+      "items": [
+        "Shadow Blade"
+      ]
+    },
+    {
+      "hero": "Lycan",
+      "reason": "Пушит быстрее, чем NP сплитит.",
+      "tips": [
+        "Дави две линии"
+      ],
+      "items": [
+        "BKB",
+        "AC"
+      ]
+    },
+    {
+      "hero": "Underlord",
+      "reason": "Dark Rift контрит сплит-пуш и спасает.",
+      "tips": [],
+      "items": [
+        "Crimson",
+        "Pipe"
+      ]
+    }
+  ],
+  "necrophos": [
+    {
+      "hero": "Ancient Apparition",
+      "reason": "Ice Blast выключает Ghost Shroud и хил.",
+      "tips": [
+        "Ульт по Ghost"
+      ],
+      "items": [
+        "Shard"
+      ]
+    },
+    {
+      "hero": "Pugna",
+      "reason": "Nether Ward наказывает спам, Decrepify спасает цель.",
+      "tips": [],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Viper",
+      "reason": "Доты с дистанции ломают реген.",
+      "tips": [],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Juggernaut",
+      "reason": "Blade Fury игнорит замедления, Omni добивает.",
+      "tips": [],
+      "items": [
+        "Manta",
+        "Basher"
+      ]
+    },
+    {
+      "hero": "Huskar",
+      "reason": "DPS сквозь шрауд и реген.",
+      "tips": [
+        "Дави линию"
+      ],
+      "items": [
+        "Armlet",
+        "Halberd"
+      ]
+    }
+  ],
+  "night stalker": [
+    {
+      "hero": "Keeper of the Light",
+      "reason": "Дневные тайминги гасят силу ночи.",
+      "tips": [
+        "Контроль рун/времени"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Underlord",
+      "reason": "Pit/ауры переживают врывы.",
+      "tips": [
+        "Pipe тайминг"
+      ],
+      "items": [
+        "Crimson",
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Treant Protector",
+      "reason": "Overgrowth удерживает влетевшего NS.",
+      "tips": [],
+      "items": [
+        "Aghanim's Shard"
+      ]
+    },
+    {
+      "hero": "Disruptor",
+      "reason": "Static Storm ловит на входе.",
+      "tips": [],
+      "items": [
+        "Aghanim's"
+      ]
+    },
+    {
+      "hero": "Bristleback",
+      "reason": "Стоит фронтом ночью.",
+      "tips": [],
+      "items": [
+        "Crimson"
+      ]
+    }
+  ],
+  "nyx assassin": [
+    {
+      "hero": "Slardar",
+      "reason": "Вижен нивелирует Vendetta, бьёт блинк-инициатора.",
+      "tips": [
+        "Смоки по кулдауну"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Bounty Hunter",
+      "reason": "Track даёт постоянный вижен и давление.",
+      "tips": [
+        "Greaves на диспел"
+      ],
+      "items": [
+        "Greaves"
+      ]
+    },
+    {
+      "hero": "Zeus",
+      "reason": "Глобал-вижен не даёт гангать свободно.",
+      "tips": [
+        "Пикируй вне вижена"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Tidehunter",
+      "reason": "Толстая цель, Anchor Smash снижает урон Nyx.",
+      "tips": [],
+      "items": [
+        "Pipe"
+      ]
+    }
+  ],
+  "ogre magi": [
+    {
+      "hero": "Silencer",
+      "reason": "Global и Last Word мешают кастам и бафам.",
+      "tips": [
+        "Следи за глобалом"
+      ],
+      "items": [
+        "Force",
+        "Glimmer"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изолирует толстого саппорта, мешает Multicast'у.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс и фокус в саппорта.",
+      "tips": [
+        "Дасты"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Outworld Devourer",
+      "reason": "Astral сейвит таргет от Ignite/Fireblast.",
+      "tips": [
+        "Позиция"
+      ],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Doom",
+      "reason": "Отключает способности и таланты.",
+      "tips": [],
+      "items": [
+        "Blink"
+      ]
+    }
+  ],
+  "omniknight": [
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает кастовать сейвы.",
+      "tips": [
+        "Force"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Disruptor",
+      "reason": "Glimpse/Static ловят до кастов.",
+      "tips": [],
+      "items": [
+        "Aghanim's"
+      ]
+    },
+    {
+      "hero": "Outworld Devourer",
+      "reason": "Astral контрит Guardian Angel.",
+      "tips": [
+        "Сейви после фокуса"
+      ],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Ancient Apparition",
+      "reason": "Ice Blast режет хил и Grace.",
+      "tips": [
+        "Синхронизируй с фокусом"
+      ],
+      "items": [
+        "Shard"
+      ]
+    },
+    {
+      "hero": "Viper",
+      "reason": "Break мешает пассивке и замедлениям.",
+      "tips": [],
+      "items": [
+        "Hurricane Pike"
+      ]
+    }
+  ],
+  "oracle": [
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает сейвам и диспелам.",
+      "tips": [
+        "Force"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция саппорта без эскейпа.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс мешает кастам, тонкая цель.",
+      "tips": [
+        "Детект"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Mana Burn сильно бьёт по манапулу Oracle.",
+      "tips": [
+        "Сентри"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Дивинг в тыл и фокус саппорта.",
+      "tips": [
+        "Орчид тайминг"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    }
+  ],
+  "outworld devourer": [
+    {
+      "hero": "Silencer",
+      "reason": "Global ломает тайминги Astral/санити.",
+      "tips": [
+        "Позиция вне вижена"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Mana Burn и Carapace по астралу.",
+      "tips": [
+        "Сентри"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция в когах мешает кастам.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс мешает астралу и бурсту.",
+      "tips": [
+        "Дасты"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Достигает OD и не даёт кастовать.",
+      "tips": [
+        "Орчид"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    }
+  ],
+  "pangolier": [
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает Rolling Thunder.",
+      "tips": [
+        "Считай КД глобала"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Doom",
+      "reason": "Выключает до врыва.",
+      "tips": [],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Disruptor",
+      "reason": "Static Storm ловит под ролл.",
+      "tips": [],
+      "items": [
+        "Aghanim's"
+      ]
+    },
+    {
+      "hero": "Grimstroke",
+      "reason": "Soulbind мешает катиться.",
+      "tips": [],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Hex/стан прерывают катку.",
+      "tips": [
+        "Держи блинк"
+      ],
+      "items": [
+        "Blink"
+      ]
+    }
+  ],
+  "phantom lancer": [
+    {
+      "hero": "Axe",
+      "reason": "Helix чистит иллюзии.",
+      "tips": [
+        "Crimson"
+      ],
+      "items": [
+        "Crimson",
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Earthshaker",
+      "reason": "Echo Slam стирает иллюзии.",
+      "tips": [
+        "Фарм блинк"
+      ],
+      "items": [
+        "Blink",
+        "Shard"
+      ]
+    },
+    {
+      "hero": "Underlord",
+      "reason": "AoE и ауры режут урон PL.",
+      "tips": [],
+      "items": [
+        "Crimson",
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Zeus",
+      "reason": "AoE магия и вижен.",
+      "tips": [],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Sven",
+      "reason": "Cleaves уничтожают иллюзии.",
+      "tips": [
+        "BKB тайминг"
+      ],
+      "items": [
+        "Daedalus",
+        "BKB"
+      ]
+    }
+  ],
+  "phoenix": [
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает яйцу.",
+      "tips": [
+        "Force"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Hook и коги мешают сейвить яйцо.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Lifestealer",
+      "reason": "Rage игнорит замедления.",
+      "tips": [],
+      "items": [
+        "Manta"
+      ]
+    },
+    {
+      "hero": "Ursa",
+      "reason": "Быстро ломает яйцо.",
+      "tips": [
+        "TP сейв"
+      ],
+      "items": [
+        "Diffusal",
+        "Basher"
+      ]
+    },
+    {
+      "hero": "Juggernaut",
+      "reason": "Blade Fury+Omni убивают до Supernova.",
+      "tips": [],
+      "items": [
+        "Manta",
+        "Basher"
+      ]
+    }
+  ],
+  "puck": [
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает шифтам и ускользанию.",
+      "tips": [
+        "Следи за глобалом"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Doom",
+      "reason": "Отключает мобильность полностью.",
+      "tips": [],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Hex и стан ловят Пака.",
+      "tips": [
+        "Позиция вне вижена"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Skywrath Mage",
+      "reason": "Seal и бурст по тонкой цели.",
+      "tips": [],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс мешает шифтам.",
+      "tips": [
+        "Дасты"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    }
+  ],
+  "pudge": [
+    {
+      "hero": "Lifestealer",
+      "reason": "Rage игнорит магию и Dismember.",
+      "tips": [
+        "Rage по таймингу"
+      ],
+      "items": [
+        "Armlet",
+        "Halberd"
+      ]
+    },
+    {
+      "hero": "Viper",
+      "reason": "Break отключает Flesh Heap.",
+      "tips": [
+        "Держи дистанцию"
+      ],
+      "items": [
+        "Dragon Lance",
+        "Force"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Hookshot+Cogs ломают позицию.",
+      "tips": [
+        "Сохраняй TP"
+      ],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Necrophos",
+      "reason": "Heartstopper и Scythe карают за HP пул.",
+      "tips": [],
+      "items": [
+        "Hood",
+        "Greaves"
+      ]
+    },
+    {
+      "hero": "Venomancer",
+      "reason": "Доты мешают уходить после хука.",
+      "tips": [
+        "Ward’ы в choke-поинты"
+      ],
+      "items": [
+        "Veil",
+        "Spirit Vessel"
+      ]
+    }
+  ],
+  "pugna": [
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Mana Burn и Carapace ловят Decrepify/Blast.",
+      "tips": [
+        "Сентри"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция саппорта.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Добирается в бэклайн.",
+      "tips": [
+        "Орчид"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает сейвам и комбе.",
+      "tips": [],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Phantom Assassin",
+      "reason": "Быстро убивает тонкую цель.",
+      "tips": [
+        "Дасты"
+      ],
+      "items": [
+        "BKB"
+      ]
+    }
+  ],
+  "queen of pain": [
+    {
+      "hero": "Silencer",
+      "reason": "Global и Last Word ломают мобильность.",
+      "tips": [
+        "Считай КД"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Carapace ловит Screams, манаберн.",
+      "tips": [
+        "Детект"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Коги прерывают блинк и изолируют.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Превосходит в мобильности и бурсте.",
+      "tips": [
+        "Орчид тайминг"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    },
+    {
+      "hero": "Doom",
+      "reason": "Выключает на весь файт.",
+      "tips": [],
+      "items": [
+        "Blink"
+      ]
+    }
+  ],
+  "razor": [
+    {
+      "hero": "Viper",
+      "reason": "Кайтит на рейндже, Break мешает Static Link.",
+      "tips": [
+        "Харкай линию"
+      ],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Oracle",
+      "reason": "False Promise нейтрализует урон от Link.",
+      "tips": [
+        "Позиция"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Disruptor",
+      "reason": "Static Storm прерывает беги.",
+      "tips": [],
+      "items": [
+        "Aghanim's"
+      ]
+    },
+    {
+      "hero": "Outworld Devourer",
+      "reason": "Astral сейвит союзников из-под Link.",
+      "tips": [
+        "Сейви"
+      ],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Terrorblade",
+      "reason": "Sunder ломает размены.",
+      "tips": [
+        "Сейв Sunder"
+      ],
+      "items": [
+        "Manta"
+      ]
+    }
+  ],
+  "riki": [
+    {
+      "hero": "Slardar",
+      "reason": "Вижен по инвизу, башит.",
+      "tips": [
+        "Dust/Sentry"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Zeus",
+      "reason": "Global вижен ломает ганги.",
+      "tips": [
+        "Позиция"
+      ],
+      "items": [
+        "Aether"
+      ]
+    },
+    {
+      "hero": "Bounty Hunter",
+      "reason": "Track даёт вижен, мешает ганкам.",
+      "tips": [
+        "Контроль вижена"
+      ],
+      "items": [
+        "Greaves"
+      ]
+    },
+    {
+      "hero": "Spirit Breaker",
+      "reason": "Преследует по карте, ломает мобильность.",
+      "tips": [
+        "TP сейв"
+      ],
+      "items": [
+        "Shadow Blade"
+      ]
+    }
+  ],
+  "rubick": [
+    {
+      "hero": "Silencer",
+      "reason": "Global мешает воровать и кастовать.",
+      "tips": [
+        "Force"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция ломает касты.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс мешает ответить.",
+      "tips": [
+        "Детект"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Carapace ловит спеллы Rubick.",
+      "tips": [],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Быстро добирается до саппорта.",
+      "tips": [
+        "Орчид"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    }
+  ],
+  "shadow fiend": [
+    {
+      "hero": "Silencer",
+      "reason": "Global сбивает Requiem.",
+      "tips": [
+        "Force"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Carapace ловит рейзы, ганк-потенциал.",
+      "tips": [
+        "Сентри"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Hook мешает кастовать ульт.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс ломает прокаст.",
+      "tips": [
+        "Дасты"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    },
+    {
+      "hero": "Doom",
+      "reason": "Выключает на файт.",
+      "tips": [],
+      "items": [
+        "Blink"
+      ]
+    }
+  ],
+  "silencer": [
+    {
+      "hero": "Anti-Mage",
+      "reason": "Манаберн и мобильность нивелируют угрозу.",
+      "tips": [
+        "Не трать Blink без вижена"
+      ],
+      "items": [
+        "Manta"
+      ]
+    },
+    {
+      "hero": "Disruptor",
+      "reason": "Glimpse/Storm ловят до глобала.",
+      "tips": [],
+      "items": [
+        "Aghanim's"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Hookshot сбивает позицию саппорта.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Puck",
+      "reason": "Шифт и мобильность игнорят сало.",
+      "tips": [
+        "Witch Blade"
+      ],
+      "items": [
+        "Witch Blade"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс и фокус.",
+      "tips": [
+        "Детект"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    }
+  ],
+  "skywrath mage": [
+    {
+      "hero": "Anti-Mage",
+      "reason": "Mana Void убивает Sky за бурст.",
+      "tips": [
+        "Сейв вижен"
+      ],
+      "items": [
+        "Manta"
+      ]
+    },
+    {
+      "hero": "Nyx Assassin",
+      "reason": "Carapace по AoE, манаберн.",
+      "tips": [
+        "Сентри"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция саппорта.",
+      "tips": [],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Puck",
+      "reason": "Шифт и сайленс контрят бурст.",
+      "tips": [
+        "Держи рейндж"
+      ],
+      "items": [
+        "Witch Blade"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Сайленс мешает кастам.",
+      "tips": [
+        "Dust"
+      ],
+      "items": [
+        "Diffusal"
+      ]
+    }
+  ],
+  "slardar": [
+    {
+      "hero": "Viper",
+      "reason": "Break и кайт.",
+      "tips": [
+        "Позиция"
+      ],
+      "items": [
+        "Hurricane Pike"
+      ]
+    },
+    {
+      "hero": "Venomancer",
+      "reason": "Замедления мешают инициации.",
+      "tips": [
+        "Pipe"
+      ],
+      "items": [
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Underlord",
+      "reason": "Pit ловит на входе.",
+      "tips": [],
+      "items": [
+        "Crimson",
+        "Pipe"
+      ]
+    },
+    {
+      "hero": "Necrophos",
+      "reason": "Scythe и Heartstopper убивают танков.",
+      "tips": [],
+      "items": [
+        "Greaves"
+      ]
+    },
+    {
+      "hero": "Timbersaw",
+      "reason": "Чистый урон режет плотных героев.",
+      "tips": [],
+      "items": [
+        "Lotus"
+      ]
+    }
+  ],
+  "slark": [
+    {
+      "hero": "Axe",
+      "reason": "Call держит Slark, Helix наказывает Dark Pact.",
+      "tips": [
+        "Call по прыжку"
+      ],
+      "items": [
+        "Blade Mail",
+        "Crimson"
+      ]
+    },
+    {
+      "hero": "Legion Commander",
+      "reason": "Duel через ульт, Press the Attack диспелит.",
+      "tips": [
+        "Байт на ульт"
+      ],
+      "items": [
+        "Blade Mail",
+        "BKB"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Стан+Хекс до ухода в тень.",
+      "tips": [
+        "Держи блинк"
+      ],
+      "items": [
+        "Blink"
+      ]
+    },
+    {
+      "hero": "Disruptor",
+      "reason": "Glimpse возвращает после ульта.",
+      "tips": [
+        "Аганим тайминг"
+      ],
+      "items": [
+        "Aghanim's"
+      ]
+    },
+    {
+      "hero": "Bloodseeker",
+      "reason": "Rupture мешает мобильности.",
+      "tips": [
+        "Вижен"
+      ],
+      "items": [
+        "BKB"
+      ]
+    }
+  ],
+  "snapfire": [
+    {
+      "hero": "Clockwerk",
+      "reason": "Изоляция мешает кастовать Mortimer Kisses.",
+      "tips": [
+        "Сейв TP"
+      ],
+      "items": [
+        "Blade Mail"
+      ]
+    },
+    {
+      "hero": "Silencer",
+      "reason": "Global ломает ульт.",
+      "tips": [
+        "Считай КД"
+      ],
+      "items": [
+        "Force"
+      ]
+    },
+    {
+      "hero": "Storm Spirit",
+      "reason": "Добирается до саппорта.",
+      "tips": [
+        "Орчид"
+      ],
+      "items": [
+        "Orchid"
+      ]
+    },
+    {
+      "hero": "Riki",
+      "reason": "Контрит по механике и таймингам.",
+      "tips": [
+        ""
+      ],
+      "items": [
+        ""
+      ]
+    }
+  ],
+  "phantom assassin": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "sand king": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "shadow demon": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "shadow shaman": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "sniper": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "spectre": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "spirit breaker": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "storm spirit": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "sven": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "techies": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "templar assassin": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "terrorblade": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "tidehunter": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "timbersaw": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "tinker": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "tiny": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "treant protector": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "troll warlord": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "tusk": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "underlord": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "undying": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "ursa": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "vengeful spirit": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "venomancer": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "viper": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "visage": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "void spirit": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "warlock": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "weaver": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "windranger": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "winter wyvern": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "witch doctor": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "wraith king": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ],
+  "zeus": [
+    {
+      "hero": "Silencer",
+      "reason": "Global Silence мешает реализации способностей.",
+      "tips": [
+        "Следи за кулдауном глобала"
+      ],
+      "items": [
+        "Force Staff"
+      ]
+    },
+    {
+      "hero": "Lion",
+      "reason": "Контроль и burst урон до инициации.",
+      "tips": [
+        "Инициация из тумана"
+      ],
+      "items": [
+        "Blink",
+        "Aether Lens"
+      ]
+    }
+  ]
+}
